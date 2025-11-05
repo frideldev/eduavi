@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Exclude all SharedPreferences files -->
+    <exclude domain="sharedpref" path="." />
+    <!-- Exclude all database files -->
+    <exclude domain="database" path="." />
+    <!-- Exclude all external files -->
+    <exclude domain="external" path="." />
+    <!-- Include only specific files if needed -->
+    <!-- <include domain="file" path="important_data/" /> -->
+</full-backup-content>

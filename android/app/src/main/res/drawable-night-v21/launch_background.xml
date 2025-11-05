@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Splash screen con gradiente similar al AuthBackground -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Fondo con gradiente -->
+    <item>
+        <shape>
+            <gradient
+                android:angle="135"
+                android:startColor="#FFFEF3E2"
+                android:centerColor="#FFF8FAFC"
+                android:endColor="#FFFFFFFF"
+                android:type="linear" />
+        </shape>
+    </item>
+</layer-list>

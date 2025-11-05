@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "956642176487",
+    "project_id": "eduavi-mobile",
+    "storage_bucket": "eduavi-mobile.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:956642176487:android:53a5a484fd6862dd28e142",
+        "android_client_info": {
+          "package_name": "com.eduavi.eduavimobile"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "956642176487-4s1qgnk1eqvlaoa9req6t9hadq1qpiic.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAA2axIs1PNFMaofOu06Z419KPbwmdbgoY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "956642176487-4s1qgnk1eqvlaoa9req6t9hadq1qpiic.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

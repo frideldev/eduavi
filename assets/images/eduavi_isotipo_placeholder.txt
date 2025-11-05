@@ -1,0 +1,5 @@
+# Imagen placeholder - Reemplazar con el isotipo real
+# Crear assets/images/eduavi_isotipo.png basado en la imagen adjunta
+# Dimensiones recomendadas: 200x200px o 400x400px
+# Fondo transparente
+# Solo la forma de la cabeza con los círculos concéntricos en amarillo
